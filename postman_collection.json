@@ -1,0 +1,92 @@
+{
+  "info": {
+    "name": "Produtos API (Memória)",
+    "_postman_id": "d1b9a5e0-0000-0000-0000-mem",
+    "description": "CRUD em memória para Produtos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST /produtos - criar",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"id\": 1, \"nome\": \"Café\", \"preco\": 12.5}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/produtos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "produtos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /produtos - listar",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/produtos"
+      }
+    },
+    {
+      "name": "GET /produtos/:id - buscar por id",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/produtos/1"
+      }
+    },
+    {
+      "name": "PUT /produtos/:id - atualizar completo",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nome\": \"Café Especial\", \"preco\": 15.9}"
+        },
+        "url": "http://localhost:3000/produtos/1"
+      }
+    },
+    {
+      "name": "PATCH /produtos/:id - atualizar parcial",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"preco\": 17.49}"
+        },
+        "url": "http://localhost:3000/produtos/1"
+      }
+    },
+    {
+      "name": "DELETE /produtos/:id - remover",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/produtos/1"
+      }
+    }
+  ]
+}

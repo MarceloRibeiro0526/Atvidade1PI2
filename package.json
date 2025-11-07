@@ -1,0 +1,15 @@
+{
+  "name": "produtos_api_memoria",
+  "version": "1.0.0",
+  "description": "> **Baseado no estilo do projeto fornecido** (Express + rotas separadas e middleware de erros).   > **Sem banco de dados**: os produtos ficam em um **array em memória**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
